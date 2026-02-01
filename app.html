@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Patient Registration - Medical System</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <h1><i class="fas fa-heartbeat"></i> Medical Management</h1>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="app.html" class="active">App</a>
+                <a href="contact.html">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="app-container">
+        <section class="form-section">
+            <h2><i class="fas fa-user-plus"></i> Patient Registration</h2>
+            <form id="regForm">
+                <input type="hidden" id="editIndex"> <div class="input-group">
+                    <input type="text" id="name" placeholder="Full Name">
+                    <small id="nameError" class="error-msg"></small>
+                </div>
+
+                <div class="input-group">
+                    <input type="email" id="email" placeholder="Email (must be @gmail.com)">
+                    <small id="emailError" class="error-msg"></small>
+                </div>
+
+                <div class="input-row">
+                    <div class="input-group">
+                        <input type="number" id="age" placeholder="Age (15-70)">
+                        <small id="ageError" class="error-msg"></small>
+                    </div>
+                    <div class="input-group">
+                        <input type="text" id="phone" placeholder="Phone (starts with 61)">
+                        <small id="phoneError" class="error-msg"></small>
+                    </div>
+                </div>
+
+                <div class="input-row">
+                    <select id="gender">
+                        <option value="">Select Gender</option>
+                        <option>Male</option>
+                        <option>Female</option>
+                    </select>
+                    <select id="blood">
+                        <option value="">Blood Type</option>
+                        <option>A+</option><option>A-</option>
+                        <option>B+</option><option>B-</option>
+                        <option>O+</option><option>O-</option>
+                    </select>
+                </div>
+
+                <button type="submit" id="submitBtn">Register Patient</button>
+            </form>
+        </section>
+
+        <section class="table-section">
+            <h2><i class="fas fa-list"></i> Registered Patients</h2>
+            <div class="table-wrapper">
+                <table id="patientTable">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Age</th>
+                            <th>Phone</th>
+                            <th>Blood</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="patientList">
+                        </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

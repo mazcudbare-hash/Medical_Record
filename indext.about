@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About</title>
+</head>
+<body>
+    <nav>
+        <a href="index.html">Home</a> |
+        <a href="about.html">About</a> |
+        <a href="app.html">App</a> |
+        <a href="contact.html">Contact Us</a>
+    </nav>
+
+    <h1>About Us</h1>
+    <p>We are a simple website created using HTML.</p>
+</body>
+</html>

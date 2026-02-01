@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Home - Medical System</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+    <style>
+        /* ===== Services Section ===== */
+#services {
+    background: #fff;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#services h2 {
+    margin-bottom: 40px;
+    font-size: 2rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    padding: 40px;
+    background: var(--light);
+    border-radius: 15px;
+    transition: 0.3s;
+    border-bottom: 4px solid var(--primary);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(4, 235, 42, 0.1);
+}
+
+.card i {
+    font-size: 45px;
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+/* ===== Benefits Section ===== */
+#benefits {
+    background: var(--primary);
+    color: green;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#benefits h2 {
+    margin-bottom: 40px;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.stat-item {
+    padding: 20px;
+}
+
+.stat-item i {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.stat-item strong {
+    display: block;
+    font-size: 40px;
+    margin-top: 10px;
+}
+
+/* ===== Testimonials Section ===== */
+#testimonials {
+    background: white;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#testimonials h2 {
+    margin-bottom: 40px;
+    font-size: 2rem;
+}
+
+.testimonial-flex {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;
+    padding: 20px 0;
+}
+
+.t-card {
+    min-width: 300px;
+    background: var(--light);
+    padding: 30px;
+    border-radius: 15px;
+    position: relative;
+}
+
+.t-card i {
+    color: var(--primary);
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+
+    </style>
+<body>
+
+    <header>
+        <div class="header-container">
+            <h1><i class="fas fa-heartbeat"></i> Medical Patient Management</h1>
+            <nav>
+                <a href="index.html" class="active">Home</a>
+                <a href="about.html">About</a>
+                <a href="app.html">App</a>
+                <a href="contact.html">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="welcome">    
+                <h2>Welcome to our Healthcare Portal</h2>
+                <p>Your trusted tool for efficient healthcare management, simplifying records for clinics and hospitals.</p>
+            </div>
+            <img src="sawir.png" alt="Healthcare System" class="hero-img">
+        </section>
+
+
+        <section class="why-choose">
+            <h2>Why Choose Our System?</h2>
+            <div class="box-container">
+                <div class="box">
+                    <i class="fas fa-file-medical"></i>
+                    <p>Streamlines patient records and reduces paperwork.</p>
+                </div>
+                <div class="box">
+                    <i class="fas fa-comments"></i>
+                    <p>Improves communication between providers and patients.</p>
+                </div>
+                <div class="box">
+                    <i class="fas fa-history"></i>
+                    <p>Quick access to patient history for better decisions.</p>
+                </div>
+                <div class="box">
+                    <i class="fas fa-shield-virus"></i>
+                    <p>Supports a safer and more organized environment.</p>
+                </div>
+            </div>
+        </section>
+
+         <section id="services">
+        <h2>Our Core Services</h2>
+        <div class="grid">
+            <div class="card">
+                <i class="fas fa-file-medical"></i>
+                <h3>Digital Records</h3>
+                <p>Access patient histories instantly from any device with cloud security.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-calendar-check"></i>
+                <h3>Smart Booking</h3>
+                <p>Reduce missed appointments with automated scheduling systems.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-user-shield"></i>
+                <h3>Data Privacy</h3>
+                <p>We use top-tier encryption to keep medical data confidential.</p>
+            </div>
+        </div>
+    </section>
+
+    
+
+    <section id="benefits">
+        <h2>How We Impact Health</h2>
+        <div class="stats">
+            <div class="stat-item">
+                <i class="fas fa-user-md"></i>
+                <strong>500+</strong>
+                <span>Doctors Joined</span>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-history"></i>
+                <strong>60%</strong>
+                <span>Faster Records</span>
+            </div>
+            <div class="stat-item">
+                <i class="fas fa-hospital-alt"></i>
+                <strong>200+</strong>
+                <span>Clinics Active</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials">
+        <h2>Healthcare Leader Feedback</h2>
+        <div class="testimonial-flex">
+            <div class="t-card">
+                <i class="fas fa-quote-left"></i>
+                <p>"This system transformed our workflow. No more lost folders!"</p>
+                <h4>- Dr. Sarah Johnson</h4>
+                <span>Chief Surgeon</span>
+            </div>
+            <div class="t-card">
+                <i class="fas fa-quote-left"></i>
+                <p>"The UI is so clean. Our nurses were able to use it immediately."</p>
+                <h4>- James Smith</h4>
+                <span>Clinic Manager</span>
+            </div>
+            <div class="t-card">
+                <i class="fas fa-quote-left"></i>
+                <p>"The best investment we've made for our pediatric department."</p>
+                <h4>- Amina Farah</h4>
+                <span>Head Nurse</span>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Medical Patient Management System | All Rights Reserved</p>
+        <div class="socials">
+            <i class="fab fa-facebook"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-linkedin"></i>
+        </div>
+    </footer>
+
+</body>
+</html>

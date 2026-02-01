@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Us - Medical System</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <h1><i class="fas fa-heartbeat"></i> Medical Management</h1>
+            <nav>
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="app.html">App</a>
+                <a href="contact.html" class="active">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contact-wrapper">
+        <div class="contact-container">
+            
+            <div class="contact-info">
+                <h2>Get in Touch</h2>
+                <p>Have questions about the system? Our team is here to help 24/7.</p>
+                
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>123 Medical Drive, Health City, SM</span>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>+252 61 000 0000</span>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>support@medsystem.com</span>
+                </div>
+
+                <img src="images/contact-image.jpg" alt="Support Team" class="contact-img">
+            </div>
+
+            <div class="contact-form-box">
+                <form action="mailto:support@medsystem.com" method="post" enctype="text/plain">
+                    <div class="input-group">
+                        <label>Full Name</label>
+                        <input type="text" name="name" required placeholder="Enter your name">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Email Address</label>
+                        <input type="email" name="email" required placeholder="example@mail.com">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Message</label>
+                        <textarea name="message" rows="6" required placeholder="How can we help you?"></textarea>
+                    </div>
+
+                    <button type="submit" class="send-btn">
+                        <i class="fas fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Medical Patient Management System | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
